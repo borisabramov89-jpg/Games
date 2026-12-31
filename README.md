@@ -6,3 +6,4 @@
 |---|---|
 | רצים על זה | [ratzim-al-ze](ratzim-al-ze/) |
 | רצים על זה 3D | [ratzim-3d](ratzim-3d/) |
+| סימולטור טיסה | [flight-sim](flight-sim/) |

@@ -6,8 +6,9 @@
 
 - **רצים על זה**: `ratzim-al-ze/`, לשחק: https://borisabramov89-jpg.github.io/Games/ratzim-al-ze/
 - **רצים על זה 3D**: `ratzim-3d/`, גרסת התלת־ממד, לשחק: https://borisabramov89-jpg.github.io/Games/ratzim-3d/
+- **סימולטור טיסה**: `flight-sim/`, טיסה בתלת־ממד עם מקלדת, לשחק: https://borisabramov89-jpg.github.io/Games/flight-sim/
 
-אלה שני משחקים נפרדים. שינוי באחד לא נוגע בשני, אלא אם ביקשו.
+אלה משחקים נפרדים. שינוי באחד לא נוגע באחרים, אלא אם ביקשו.
 
 ## איך מפרסמים
 
